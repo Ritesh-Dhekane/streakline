@@ -1,0 +1,22 @@
+# Streakline
+
+> View anyone's public GitHub activity: contribution heatmap, streaks, languages and top repositories.
+
+Streakline shows anyone's public GitHub activity on one readable page. It is for developers and anyone who wants to look at a GitHub profile. Enter a username to see it. It is free and needs no sign-in. Each visitor can look up 10 different people a day; the examples do not count.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Contribution heatmap by year, current and longest streaks, and hourly and weekday rhythm
+- Languages, top repositories and the projects a person contributes to
+- Compare two people, or see a year in review
+- A live card for a GitHub profile README, share links and a PNG download
+- One page for your GitHub, Codeforces, Chess.com, Lichess, GitLab, LeetCode and GeeksforGeeks streaks
+
+## Links
+
+- [Open the app](https://ritesh-dhekane.github.io/streakline/): look up a GitHub username
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio
