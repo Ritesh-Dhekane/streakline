@@ -1,0 +1,80 @@
+{
+  "generated": "2026-12-31",
+  "languages": [
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 7771213
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "size": 3130157
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "size": 2329685
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 1007414
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 919171
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "size": 701922
+    },
+    {
+      "name": "Vue",
+      "color": "#41b883",
+      "size": 198506
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "size": 86047
+    },
+    {
+      "name": "Astro",
+      "color": "#ff5a03",
+      "size": 23377
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "size": 22184
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 9854
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "size": 4463
+    },
+    {
+      "name": "HCL",
+      "color": "#844FBA",
+      "size": 2156
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "size": 1385
+    },
+    {
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "size": 494
+    }
+  ]
+}
